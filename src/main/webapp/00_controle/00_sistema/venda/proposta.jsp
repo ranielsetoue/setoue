@@ -2778,7 +2778,7 @@ FIM PAGINAÇÃO CONS
          } else {
              inputPrazo.value = '';
              spanDias.style.display = 'block';
-         }
+         } 
      }
      
      // Adiciona o evento de mudança no select

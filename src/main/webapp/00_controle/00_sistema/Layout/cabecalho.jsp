@@ -132,10 +132,15 @@
 						href="<%=request.getContextPath()%>/00_controle/devset/cadastro/cert_pdf.jsp">Certificado PDF</a></li>
 							<li><a class="dropdown-item"
 								href="<%=request.getContextPath()%>/00_controle/devset/cadastro/pad_pdf.jsp">Padrão PDF</a></li>
+													<li><a class="dropdown-item"
+						href="<%=request.getContextPath()%>/00_controle/devset/cadastro/unir_pdf.jsp">Unir Arquivo PDF</a></li>
+
 							<li><a class="dropdown-item"
 								href="<%=request.getContextPath()%>/00_controle/devset/treinamento/treinamento.html">treinamento</a></li>
 							<li><a class="dropdown-item"
 								href="<%=request.getContextPath()%>/00_controle/Investimento/daytrade.html">DayTrade</a></li>
+							<li><a class="dropdown-item"
+								href="<%=request.getContextPath()%>/00_controle/Investimento/estudo/1.html">Inicio do Estudo</a></li>
 						
 						</ul>
 					</div>

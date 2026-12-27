@@ -70,7 +70,7 @@
                 <div class="card card-upload shadow-sm">
                     <div class="card-header bg-primary text-white text-center py-3">
                         <h4 class="mb-0">
-                            <i class="bi bi-file-earmark-pdf-fill me-2"></i>Enviar PDFs
+                            <i class="bi bi-file-earmark-pdf-fill me-2"></i>Enviar Certificado - PDF
                         </h4>
                     </div>
                     <div class="card-body p-4 p-md-5">
